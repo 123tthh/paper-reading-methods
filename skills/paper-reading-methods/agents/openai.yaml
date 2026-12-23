@@ -1,4 +1,4 @@
 interface:
   display_name: "论文精读方法"
-  short_description: "用一个案例讲透机制和同系列差异，按问题分章"
+  short_description: "用具体案例读懂论文，跨论文对照并检验研究想法"
   default_prompt: "请用 $paper-reading-methods 精读这篇论文。按核心问题、论证顺序和已有笔记灵活分章，讲清关键机制、公式、流程和适用边界。插入并逐项解读关键原图原表，应用标题与色块规范，逐张核验表格与正文等宽并左右对齐。"

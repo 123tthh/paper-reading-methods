@@ -17,6 +17,8 @@
 | Markdown 笔记 | 文本生成 | 保留结构，不承诺固定颜色和尺寸 |
 | HTML 彩色笔记 | 文件生成、浏览器预览 | 能生成但不能预览时明确尚未视觉核验 |
 | 数学公式 | 原生公式、MathML 或其他渲染器 | 保留准确 LaTeX，标明仍需渲染，不能当作视觉交付已完成 |
+| [合成时序示例](../skills/paper-reading-methods/scripts/timing_check.py) | Python 3 标准库，可选 | 直接读[手算例和运行记录](../skills/paper-reading-methods/references/independent-experiments.md)，说明本次未运行 |
+| 独立验证研究想法 | 对应的输入、实现和获准使用的计算环境 | 明确可验证的子问题、运行状态和目标系统上仍缺的证据 |
 | 云端笔记编辑 | 当前平台可用的编辑工具及用户授权 | 先提供本地内容；外部保存需实际读回确认 |
 
 ## 版本差异

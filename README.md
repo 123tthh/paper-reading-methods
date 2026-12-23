@@ -1,6 +1,20 @@
 # 论文精读方法 · Paper Reading Methods
 
-**v0.5.0**
+**v0.6.0**
+
+## 怎样验证阅读中产生的想法
+
+如果能更早看见遥控器滑落，就能及时取消放置吗？[SuperSONIC 案例拆解](skills/paper-reading-methods/references/supersonic-case.md)沿一次取放追踪目标、指令和验收。换一篇论文对照时，先看另一个系统在哪一步能做出不同选择，再检查评价方式能否对齐。
+
+[独立实验指南](skills/paper-reading-methods/references/independent-experiments.md)从竞争解释出发，给出配对干预、基线复核、反例和改判方法。可复制[研究记录模板](skills/paper-reading-methods/assets/research-check.md)，或在仓库根目录运行下面的[合成时序实验](skills/paper-reading-methods/scripts/timing_check.py)。仅使用 Python 3 标准库，读取笔记无需运行脚本。
+
+```bash
+python3 skills/paper-reading-methods/scripts/timing_check.py
+```
+
+四种条件下各枚举 400 个事件时点。试着在命令末尾加上 `--deadline-ms 100`，观察缩短窗口如何改变结果。数字只描述合成时钟，原笔记的机器人与模型实验另见正文。
+
+> 请参考 SuperSONIC 的写法，选目标论文里的一个任务贯穿全文。在决定结果的步骤引入另一篇工作，说明替换后谁接手、哪些条件不同。针对我提出的想法，设计一项能区分两种解释的最小实验，写清什么结果会让我改变判断。
 
 ## 五篇 Markdown 精读笔记
 
@@ -8,7 +22,7 @@
 
 [案例目录](skills/paper-reading-methods/examples/README.md)按阅读问题标出推荐章节。五篇正文与插图随技能一起安装，离线阅读时请保留同目录的 `media/`。读 SuperSONIC 时，可以从一次遥控器取放跟到控制器接口，再看笔记如何区分论文结果与独立实验。
 
-[π1 双手交接案例](skills/paper-reading-methods/references/pi1-case.md)用一次操作对照同系列论文的差异。[提纲指南](skills/paper-reading-methods/references/outline-guide.md)展示 RLinf 和 π1 的长短两种读法，章节可随问题调整。
+[π1 双手交接案例](skills/paper-reading-methods/references/pi1-case.md)用一次操作对照同系列论文的差异。[提纲指南](skills/paper-reading-methods/references/outline-guide.md)展示 RLinf、π1 和 SuperSONIC 如何按问题调整篇幅，章节可随问题调整。
 
 想把笔记写得更自然，可参考[段落改写示例](skills/paper-reading-methods/references/clear-prose.md)，沿一个场景读图，用实验数字讲清实际差别。
 
@@ -73,7 +87,7 @@ HTML 模板可离线打开，样例公式使用 MathML 并保留 LaTeX 源码；
 
 ## 版本与验证
 
-当前版本为 **0.5.0**。自 0.2.0 起，将原有本地插件整理为平台无关的技能包，去除私人知识库依赖与会话记录，保留可选宿主配置。发布前检查文件引用、JSON 配置、技能元数据和公开内容。未在所有 Agent 中逐一运行，不将格式兼容视为端到端验证。阅读方法不需要外部服务；读取网络论文、PDF、编辑云端文档和渲染复杂公式取决于宿主能力。
+当前版本为 **0.6.0**。自 0.2.0 起，将原有本地插件整理为平台无关的技能包，去除私人知识库依赖与会话记录，保留可选宿主配置。发布前检查文件引用、JSON 配置、技能元数据和公开内容。未在所有 Agent 中逐一运行，不将格式兼容视为端到端验证。阅读方法不需要外部服务；读取网络论文、PDF、编辑云端文档和渲染复杂公式取决于宿主能力。
 
 ## License
 
