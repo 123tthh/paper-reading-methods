@@ -1,6 +1,14 @@
 # 论文精读方法 · Paper Reading Methods
 
-**v0.4.0**　[π1 双手交接案例](skills/paper-reading-methods/references/pi1-case.md)用一次操作对照同系列论文的差异。[提纲指南](skills/paper-reading-methods/references/outline-guide.md)展示 RLinf 和 π1 的长短两种读法，章节可随问题调整。
+**v0.5.0**
+
+## 五篇 Markdown 精读笔记
+
+[UHC](skills/paper-reading-methods/examples/uhc.md) · [RoboTTT](skills/paper-reading-methods/examples/robottt.md) · [RLinf](skills/paper-reading-methods/examples/rlinf.md) · [π1](skills/paper-reading-methods/examples/pi1.md) · [SuperSONIC](skills/paper-reading-methods/examples/supersonic.md)
+
+[案例目录](skills/paper-reading-methods/examples/README.md)按阅读问题标出推荐章节。五篇正文与插图随技能一起安装，离线阅读时请保留同目录的 `media/`。读 SuperSONIC 时，可以从一次遥控器取放跟到控制器接口，再看笔记如何区分论文结果与独立实验。
+
+[π1 双手交接案例](skills/paper-reading-methods/references/pi1-case.md)用一次操作对照同系列论文的差异。[提纲指南](skills/paper-reading-methods/references/outline-guide.md)展示 RLinf 和 π1 的长短两种读法，章节可随问题调整。
 
 想把笔记写得更自然，可参考[段落改写示例](skills/paper-reading-methods/references/clear-prose.md)，沿一个场景读图，用实验数字讲清实际差别。
 
@@ -65,11 +73,11 @@ HTML 模板可离线打开，样例公式使用 MathML 并保留 LaTeX 源码；
 
 ## 版本与验证
 
-当前版本为 **0.4.0**。自 0.2.0 起，将原有本地插件整理为平台无关的技能包，去除私人知识库依赖与会话记录，保留可选宿主配置。发布前检查文件引用、JSON 配置、技能元数据和公开内容。未在所有 Agent 中逐一运行，不将格式兼容视为端到端验证。阅读方法不需要外部服务；读取网络论文、PDF、编辑云端文档和渲染复杂公式取决于宿主能力。
+当前版本为 **0.5.0**。自 0.2.0 起，将原有本地插件整理为平台无关的技能包，去除私人知识库依赖与会话记录，保留可选宿主配置。发布前检查文件引用、JSON 配置、技能元数据和公开内容。未在所有 Agent 中逐一运行，不将格式兼容视为端到端验证。阅读方法不需要外部服务；读取网络论文、PDF、编辑云端文档和渲染复杂公式取决于宿主能力。
 
 ## License
 
-[MIT](LICENSE)。可使用、修改与分发本仓库的方法说明、模板和配置，遵守许可证中的署名与许可保留要求。外部论文和第三方材料不在本仓库授权范围内。
+[MIT](LICENSE)。可使用、修改与分发本仓库的方法说明、模板和配置，遵守许可证中的署名与许可保留要求。示例笔记、论文图表和第三方材料的权利归各自权利人，详见[案例目录](skills/paper-reading-methods/examples/README.md)。
 
 
 ### 行内数学与方法论讲解规范

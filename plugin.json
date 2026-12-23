@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "paper-reading-methods",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "中文论文精读。用具体案例贯穿问题、机制和证据，比较同系列论文的继承与变化。按需分章，逐项解读原图原表、公式和流程，保留表格等宽与四色讲解规范。",
   "author": {
     "name": "123tthh"
