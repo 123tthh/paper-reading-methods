@@ -1,5 +1,7 @@
 # 论文精读方法 · Paper Reading Methods
 
+**v0.4.0**　[π1 双手交接案例](skills/paper-reading-methods/references/pi1-case.md)用一次操作对照同系列论文的差异。[提纲指南](skills/paper-reading-methods/references/outline-guide.md)展示 RLinf 和 π1 的长短两种读法，章节可随问题调整。
+
 想把笔记写得更自然，可参考[段落改写示例](skills/paper-reading-methods/references/clear-prose.md)，沿一个场景读图，用实验数字讲清实际差别。
 
 **适用于不同 AI Agent 的论文精读技能与笔记模板。** 从研究问题出发，沿架构图拆解模块，解释关键公式，再把训练、推理与实验证据连起来。默认中文，支持按要求切换语言。
@@ -19,13 +21,13 @@ cd paper-reading-methods
 
 ```text
 请先读取 skills/paper-reading-methods/SKILL.md，并按其中的相对路径读取
-references/method-guide.md、references/format-guide.md 和 references/figures-and-tables.md。
-用这套方法精读我提供的论文，按“研究背景—方法论—实验”组织笔记，
+references/method-guide.md、references/outline-guide.md、references/format-guide.md 和 references/figures-and-tables.md。
+用这套方法精读我提供的论文，用一个具体案例贯穿全文，按核心问题灵活分章，有直接前作时比较继承与改动，
 解释模块、公式、训练与推理流程，实际插入论文关键原图、原表并逐项解读。
 未读到的内容明确标为未核实。请输出中文 HTML 笔记并检查渲染。
 ```
 
-如果 Agent 不能访问本地文件，将上述四个 Markdown 文件连同目标论文作为附件提供；没有附件功能时按顺序粘贴其内容。需要视觉输出时同时提供 HTML 与 CSS 模板。只给一个 GitHub 链接不保证 Agent 会读取所有文件。
+如果 Agent 不能访问本地文件，将上述五个 Markdown 文件及任务涉及的案例文件连同目标论文作为附件提供；没有附件功能时按顺序粘贴其内容。需要视觉输出时同时提供 HTML 与 CSS 模板。只给一个 GitHub 链接不保证 Agent 会读取所有文件。
 
 ## 支持技能目录的 Agent
 
@@ -39,7 +41,7 @@ references/method-guide.md、references/format-guide.md 和 references/figures-a
 
 ## 精读与排版规则
 
-完整笔记保留三个正文一级章节：**1. 研究背景 → 2. 方法论 → 3. 实验**。摘要和来源放前面，结论与局限并入第三部分末尾；短问题直接短答，二级章节按论文实际内容调整。
+章节按问题和证据安排。可以按研究背景、方法论、实验和结论展开，也可以把消融放在对应机制旁，回到开篇案例收束。局部提问直接回答。
 
 - 背景：已有能力、具体困难和设计回应。
 - 方法：总体接口、模块数据流、变量与公式、训练和推理全流程。
@@ -63,7 +65,7 @@ HTML 模板可离线打开，样例公式使用 MathML 并保留 LaTeX 源码；
 
 ## 版本与验证
 
-版本 **0.2.0**：将原有本地插件整理为平台无关的技能包，去除私人知识库依赖与会话记录，保留可选宿主配置。发布前检查文件引用、JSON 配置、技能元数据和公开内容。未在所有 Agent 中逐一运行，不将格式兼容视为端到端验证。阅读方法不需要外部服务；读取网络论文、PDF、编辑云端文档和渲染复杂公式取决于宿主能力。
+当前版本为 **0.4.0**。自 0.2.0 起，将原有本地插件整理为平台无关的技能包，去除私人知识库依赖与会话记录，保留可选宿主配置。发布前检查文件引用、JSON 配置、技能元数据和公开内容。未在所有 Agent 中逐一运行，不将格式兼容视为端到端验证。阅读方法不需要外部服务；读取网络论文、PDF、编辑云端文档和渲染复杂公式取决于宿主能力。
 
 ## License
 
